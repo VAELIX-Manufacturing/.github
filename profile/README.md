@@ -4,6 +4,14 @@
 
 <h3 align="center">Built to be checked.</h3>
 
+<p align="center">
+  <a href="https://github.com/VAELIX-System-s/.github/tree/main/enterprise"><b>Vaelix Enterprise ↗</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://enterprise.vaelix.systems/">enterprise.vaelix.systems</a>
+  &nbsp;·&nbsp;
+  <a href="https://vaelix.systems/">vaelix.systems</a>
+</p>
+
 Vaelix Manufacturing turns Vaelix designs into devices that can be trusted
 from the first power-on. We keep the hardware designs, the parts lists, the
 provisioning steps that give each device its identity, and the tests every
